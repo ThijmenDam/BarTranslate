@@ -2,6 +2,8 @@
 
 🚀 A handy (free) menu bar translator widget for macOS.
 
+Website: [apps.thijmendam.nl/bartranslate](https://apps.thijmendam.nl/bartranslate/)
+
 <p align="center">
     <img src="promo/bartranslate-appstore-promo-1.png" alt="BarTranslate promotional image 1"/>
     <br/>
